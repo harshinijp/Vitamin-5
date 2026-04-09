@@ -6,13 +6,15 @@ function CounterDisplay({ counter }) {
 
   const styles = {
     display: {
-      fontSize: "72px",
+      fontSize: "64px",
       fontWeight: "bold",
       margin: "30px 0",
       padding: "20px",
-      borderRadius: "10px",
-      backgroundColor: theme === "light" ? "#f0f0f0" : "#333333",
-      color: theme === "light" ? "#333333" : "#ffffff",
+      fontFamily: "Arial, sans-serif",
+      backgroundColor: theme === "light" ? "#ffffff" : "#000000",
+      color: theme === "light" ? "#000000" : "#ffffff",
+      border: "1px solid",
+      borderColor: theme === "light" ? "#000000" : "#ffffff",
     },
   };
 

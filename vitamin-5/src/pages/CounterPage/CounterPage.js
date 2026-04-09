@@ -8,23 +8,20 @@ function CounterPage() {
   const [counter, setCounter] = useState(0);
   const [message, setMessage] = useState("");
 
-  // Effect 1: Show message when counter > 5
   useEffect(() => {
     if (counter > 5) {
       setMessage("You passed 5!");
     } else {
       setMessage("");
     }
-  }, [counter]); // Runs whenever counter changes
+  }, [counter]);
 
-  // Effect 2: Reset counter if it becomes negative
   useEffect(() => {
     if (counter < 0) {
       setCounter(0);
     }
-  }, [counter]); // Runs whenever counter changes
+  }, [counter]);
 
-  // Increment and decrement functions
   const increment = () => {
     setCounter(counter + 1);
   };
@@ -35,31 +32,29 @@ function CounterPage() {
 
   const styles = {
     container: {
-      padding: "40px",
-      textAlign: "center",
-      backgroundColor: theme === "light" ? "#ffffff" : "#1a1a1a",
-      color: theme === "light" ? "#333333" : "#ffffff",
+      padding: "40px 20px",
+      fontFamily: "Arial, sans-serif",
+      backgroundColor: theme === "light" ? "#ffffff" : "#000000",
+      color: theme === "light" ? "#000000" : "#ffffff",
       minHeight: "100vh",
+      textAlign: "center",
+    },
+    heading: {
+      fontSize: "32px",
+      marginBottom: "30px",
     },
     message: {
       marginTop: "20px",
-      fontSize: "20px",
+      fontSize: "16px",
       fontWeight: "bold",
-      color: theme === "light" ? "#00aa00" : "#00ff00",
     },
   };
 
   return (
     <div style={styles.container}>
-      <h1>Counter Page</h1>
-      
-      {/* Pass counter value as prop to CounterDisplay */}
+      <h1 style={styles.heading}>Counter Page</h1>
       <CounterDisplay counter={counter} />
-      
-      {/* Pass functions as props to CounterControls */}
       <CounterControls increment={increment} decrement={decrement} />
-      
-      {/* Conditional rendering: only show if counter > 5 */}
       {message && <p style={styles.message}>{message}</p>}
     </div>
   );

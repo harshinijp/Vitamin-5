@@ -6,20 +6,21 @@ function Home() {
 
   const styles = {
     container: {
-      padding: "40px",
-      textAlign: "center",
-      backgroundColor: theme === "light" ? "#ffffff" : "#1a1a1a",
-      color: theme === "light" ? "#333333" : "#ffffff",
+      padding: "40px 20px",
+      fontFamily: "Arial, sans-serif",
+      backgroundColor: theme === "light" ? "#ffffff" : "#000000",
+      color: theme === "light" ? "#000000" : "#ffffff",
       minHeight: "100vh",
     },
     heading: {
-      fontSize: "48px",
+      fontSize: "32px",
       marginBottom: "20px",
+      marginTop: "0",
     },
     paragraph: {
-      fontSize: "18px",
+      fontSize: "14px",
       maxWidth: "600px",
-      margin: "0 auto",
+      margin: "15px auto",
       lineHeight: "1.6",
     },
   };
@@ -38,3 +39,4 @@ function Home() {
 }
 
 export default Home;
+

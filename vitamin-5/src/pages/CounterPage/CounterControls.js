@@ -7,21 +7,19 @@ function CounterControls({ increment, decrement }) {
   const styles = {
     container: {
       display: "flex",
-      gap: "20px",
+      gap: "15px",
       justifyContent: "center",
       marginBottom: "30px",
     },
     button: {
-      padding: "15px 30px",
-      fontSize: "18px",
-      fontWeight: "bold",
-      border: "2px solid",
-      borderRadius: "5px",
+      padding: "10px 25px",
+      fontSize: "14px",
+      fontFamily: "Arial, sans-serif",
+      border: "1px solid",
       cursor: "pointer",
-      transition: "all 0.3s",
-      backgroundColor: theme === "light" ? "#ffffff" : "#333333",
-      color: theme === "light" ? "#333333" : "#ffffff",
-      borderColor: theme === "light" ? "#333333" : "#ffffff",
+      backgroundColor: theme === "light" ? "#ffffff" : "#000000",
+      color: theme === "light" ? "#000000" : "#ffffff",
+      borderColor: theme === "light" ? "#000000" : "#ffffff",
     },
   };
 
@@ -30,28 +28,12 @@ function CounterControls({ increment, decrement }) {
       <button 
         onClick={increment} 
         style={styles.button}
-        onMouseEnter={(e) => {
-          e.target.style.backgroundColor = "#007bff";
-          e.target.style.color = "#ffffff";
-        }}
-        onMouseLeave={(e) => {
-          e.target.style.backgroundColor = theme === "light" ? "#ffffff" : "#333333";
-          e.target.style.color = theme === "light" ? "#333333" : "#ffffff";
-        }}
       >
         Increase
       </button>
       <button 
         onClick={decrement} 
         style={styles.button}
-        onMouseEnter={(e) => {
-          e.target.style.backgroundColor = "#ff6b6b";
-          e.target.style.color = "#ffffff";
-        }}
-        onMouseLeave={(e) => {
-          e.target.style.backgroundColor = theme === "light" ? "#ffffff" : "#333333";
-          e.target.style.color = theme === "light" ? "#333333" : "#ffffff";
-        }}
       >
         Decrease
       </button>

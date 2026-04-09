@@ -27,8 +27,8 @@ function Navbar() {
       </div>
       
       {/* Theme toggle button */}
-      <button onClick={toggleTheme} className="theme-button">
-        {theme === "light" ? "🌙 Dark" : "☀️ Light"}
+      <button onClick={toggleTheme} className="theme">
+        {theme === "light" ? "Dark" : "Light"}
       </button>
     </nav>
   );
